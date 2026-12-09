@@ -8,7 +8,7 @@ Este repositório não tem código de produto. Ele só hospeda, nas releases, os
 
 - A IDE conhece o nome, o tamanho e o **sha256** de cada arquivo. O hash está no código da IDE, nunca vem do servidor. Arquivo que não bate é apagado e não é executado.
 - O download acontece só quando você pede (um clique em Falar ou Ouvir), mostra o tamanho antes e guarda os arquivos para sempre. Em Configurações, "Remover voz" apaga tudo.
-- Se este repositório estiver fora do ar, a IDE baixa os modelos e o pacote do whisper.cpp das fontes oficiais (GitHub do whisper.cpp e do kokoro-onnx, Hugging Face), conferindo o mesmo sha256. Os demais arquivos (programas do Ouvir e runtime do Visual C++) só existem aqui.
+- Se este repositório estiver fora do ar, a IDE baixa os modelos e o pacote do whisper.cpp das fontes oficiais (GitHub do whisper.cpp e do kokoro-onnx, Hugging Face), conferindo o mesmo sha256. Os demais arquivos (programas do Ouvir, as três vozes `rendra-*.npy` e o runtime do Visual C++) só existem aqui.
 - Nada é instalado em segundo plano. Os programas só existem como processo enquanto a voz está em uso.
 
 ## Arquivos da release `voz-v1`
